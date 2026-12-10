@@ -51,12 +51,13 @@ body { min-width: 320px; font-family: Arial, Helvetica, sans-serif; background: 
 }
 
 .logo-block img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.header-details { display: grid; grid-template-columns: 0.75fr 1.35fr 1.05fr; flex: 1; min-width: 0; }
+.header-details { display: grid; grid-template-columns: 0.58fr 1.35fr 1.05fr; flex: 1; min-width: 0; }
 .header-field { position: relative; display: flex; min-width: 0; flex-direction: column; justify-content: center; padding: 0 1.9cqw; }
 .header-field + .header-field::before { position: absolute; top: 22%; left: 0; height: 56%; border-left: 1px solid rgb(255 255 255 / 72%); content: ""; }
 .label { display: block; color: #eea508; font-size: 2cqw; font-weight: 800; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
-.header-field strong { display: block; margin-top: 1.2cqw; overflow: hidden; font-size: 4.3cqw; font-weight: 900; line-height: 1; text-overflow: clip; white-space: nowrap; }
-.destination-field strong { font-size: 4.3cqw; }
+.header-field strong { display: block; margin-top: 0.5cqw; overflow: hidden; font-size: 4.3cqw; font-weight: 900; line-height: 1; text-overflow: clip; white-space: nowrap; }
+.destination-field strong { font-size: 5cqw; }
+.route-field strong { font-size: 3.2cqw; }
 .bus-number { width: fit-content; padding: 0.08em 0.18em; border-radius: 0.08em; animation: display-bg-blink 1.4s ease-in-out infinite; }
 
 .terminal-bottom { display: grid; grid-template-columns: 0.8fr 1.45fr 0.48fr 1.95fr 1.2fr; align-items: center; width: 100%; height: 57%; }
