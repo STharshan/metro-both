@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+* { box-sizing: border-box; }
+
+html, body, #root { min-height: 100%; margin: 0; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #090909;
+}
+
+.roster-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #ececec;
+}
+
+.roster {
+  width: min(100%, 980px);
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #777;
+}
+
+.roster h1 {
+  margin: 0;
+  padding: 5px 7px 4px;
+  font-size: clamp(14px, 2vw, 21px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.roster h1 span { color: #e11d2e; }
+
+.table-scroll { overflow-x: auto; }
+
+.roster table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: center;
+  font-size: clamp(12px, 1.65vw, 16px);
+  font-weight: 700;
+}
+
+.roster th, .roster td {
+  height: 29px;
+  padding: 3px 6px;
+  border: 1px solid #111;
+  white-space: nowrap;
+}
+
+.roster thead th {
+  height: 27px;
+  background: #bdbdbd;
+  font-size: 0.88em;
+}
+
+.roster th:first-child, .roster td:first-child { width: 36%; }
+.roster th:nth-child(2), .roster td:nth-child(2) { width: 34%; }
+.roster th:nth-child(3), .roster td:nth-child(3) { width: 17%; }
+.roster th:nth-child(4), .roster td:nth-child(4) { width: 13%; }
+
+.roster tbody tr.morning { background: #f4c52e; }
+.roster tbody tr.day { background: #05f20b; }
+.roster tbody tr.evening { background: #4b86df; }
+
+@media (max-width: 600px) {
+  .roster-page { padding: 10px; }
+}
