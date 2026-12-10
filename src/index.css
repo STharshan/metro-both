@@ -56,8 +56,8 @@ body { min-width: 320px; font-family: Arial, Helvetica, sans-serif; background: 
 .header-field + .header-field::before { position: absolute; top: 22%; left: 0; height: 56%; border-left: 1px solid rgb(255 255 255 / 72%); content: ""; }
 .label { display: block; color: #eea508; font-size: 2cqw; font-weight: 800; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
 .header-field strong { display: block; margin-top: 0.5cqw; overflow: hidden; font-size: 4.3cqw; font-weight: 900; line-height: 1; text-overflow: clip; white-space: nowrap; }
-.destination-field strong { font-size: 5cqw; }
-.route-field strong { font-size: 3.2cqw; }
+.destination-field strong { font-size: 6cqw; }
+.route-field strong { font-size: 4.2cqw; }
 .bus-number { width: fit-content; padding: 0.08em 0.18em; border-radius: 0.08em; animation: display-bg-blink 1.4s ease-in-out infinite; }
 
 .terminal-bottom { display: grid; grid-template-columns: 0.8fr 1.45fr 0.48fr 1.95fr 1.2fr; align-items: center; width: 100%; height: 57%; }
