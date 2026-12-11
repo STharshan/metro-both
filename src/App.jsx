@@ -4,30 +4,30 @@ const BLUE = "#080d83";
 const GOLD = "#eea508";
 
 const NEGOMBO_TIMETABLE = [
-  { bus: "NE 6591", start: "05:10" }, { bus: "NE 6544", start: "05:40" },
-  { bus: "NE 6569", start: "06:10" }, { bus: "NE 6530", start: "06:30" },
-  { bus: "NE 6514", start: "06:50" }, { bus: "NE 6503", start: "07:10" },
-  { bus: "NE 6554", start: "07:30" }, { bus: "NE 6497", start: "07:50" },
-  { bus: "NE 6591", start: "09:15" }, { bus: "NE 6544", start: "10:15" },
-  { bus: "NE 6569", start: "10:45" }, { bus: "NE 6530", start: "11:15" },
-  { bus: "NE 6514", start: "12:15" }, { bus: "NE 6503", start: "13:15" },
-  { bus: "NE 6554", start: "14:00" }, { bus: "NE 6497", start: "14:40" },
-  { bus: "NE 6591", start: "15:15" }, { bus: "NE 6544", start: "15:40" },
-  { bus: "NE 6569", start: "16:15" }, { bus: "NE 6530", start: "16:40" },
-  { bus: "NE 6514", start: "17:15" },
+  { bus: "NE 6554", start: "05:10" }, { bus: "NE 6490", start: "05:40" },
+  { bus: "NE 6591", start: "06:10" }, { bus: "NE 6560", start: "06:30" },
+  { bus: "NE 6569", start: "06:50" }, { bus: "NE 6530", start: "07:10" },
+  { bus: "NE 6514", start: "07:30" }, { bus: "NE 6503", start: "07:50" },
+  { bus: "NE 6554", start: "09:15" }, { bus: "NE 6490", start: "10:15" },
+  { bus: "NE 6591", start: "10:45" }, { bus: "NE 6560", start: "11:15" },
+  { bus: "NE 6569", start: "12:15" }, { bus: "NE 6530", start: "13:15" },
+  { bus: "NE 6514", start: "14:00" }, { bus: "NE 6503", start: "14:40" },
+  { bus: "NE 6554", start: "15:15" }, { bus: "NE 6490", start: "15:40" },
+  { bus: "NE 6591", start: "16:15" }, { bus: "NE 6560", start: "16:40" },
+  { bus: "NE 6569", start: "17:15" },
 ];
 
 const MAKUMBURA_TIMETABLE = [
-  { bus: "NE 6540", start: "05:00" }, { bus: "NE 5236", start: "05:30" },
-  { bus: "NE 5234", start: "06:00" }, { bus: "NE 6492", start: "06:20" },
-  { bus: "NE 6501", start: "06:40" }, { bus: "NE 6593", start: "07:00" },
-  { bus: "NE 5208", start: "07:20" }, { bus: "NE 5232", start: "07:40" },
-  { bus: "NE 6540", start: "09:30" }, { bus: "NE 5236", start: "10:00" },
-  { bus: "NE 5234", start: "11:00" }, { bus: "NE 6492", start: "12:00" },
-  { bus: "NE 6501", start: "13:00" }, { bus: "NE 6593", start: "13:30" },
-  { bus: "NE 5208", start: "15:30" }, { bus: "NE 5232", start: "16:30" },
-  { bus: "NE 6540", start: "17:00" }, { bus: "NE 5236", start: "17:30" },
-  { bus: "NE 5234", start: "18:00" },
+  { bus: "NE 5234", start: "05:00" }, { bus: "NE 5232", start: "05:30" },
+  { bus: "NE 6501", start: "06:00" }, { bus: "NE 6593", start: "06:20" },
+  { bus: "NE 5208", start: "06:40" }, { bus: "NE 6492", start: "07:00" },
+  { bus: "NE 6540", start: "07:20" }, { bus: "NE 5236", start: "07:40" },
+  { bus: "NE 5234", start: "09:30" }, { bus: "NE 5232", start: "10:00" },
+  { bus: "NE 6501", start: "11:00" }, { bus: "NE 6593", start: "12:00" },
+  { bus: "NE 5208", start: "13:00" }, { bus: "NE 6492", start: "13:30" },
+  { bus: "NE 6540", start: "15:30" }, { bus: "NE 5236", start: "16:30" },
+  { bus: "NE 5234", start: "17:00" }, { bus: "NE 5232", start: "17:30" },
+  { bus: "NE 6501", start: "18:00" },
 ];
 
 const pad = (n) => String(n).padStart(2, "0");
